@@ -1,0 +1,7 @@
+### Cancel Order
+POST http://localhost:4004/odata/v4/order/cancelOrder
+Content-Type: application/json
+
+{
+  "ID":"1b418224-1432-41d5-8993-bcf30b5eaade"
+}
